@@ -1,0 +1,8 @@
+landingai-ade
+pandas
+python-dotenv
+pathway[all]
+pathway[xpack-llm]
+pathway
+google-generativeai
+agentic-doc
